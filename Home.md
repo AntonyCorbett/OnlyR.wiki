@@ -21,8 +21,9 @@ Settings are as follows:
 * Max recording time - The maximum time OnlyR will record.
 * Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds.
 * Genre - The text to place in the MP3 Genre tag.
+* Recording folder - The root folder for storing recordings. Leave blank to accept the default (MyDocuments\OnlyR).
 
-Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
+Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. By default, OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
 
 ## Recording
 
