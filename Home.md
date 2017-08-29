@@ -8,7 +8,7 @@ Download and run the OnlyRSetup.exe file. OnlyR doesn't install system DLLs, reg
 
 # Configuration
 
-Click the Settings button to display the Settings window as shown below:
+Click the **Settings** button to display the Settings window as shown below:
 
 ![Settings Window](http://cv8.org.uk/soundbox/OnlyR/Images/OnlyR03.png)
 
@@ -22,7 +22,13 @@ Settings are as follows:
 * Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds
 * Genre - The text to place in the MP3 Genre tag
 
+Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
 
+## Command-Line Options
 
+You can specify the "/id=" command-line option to include a unique identifier when storing settings and recordings. For example, if you append "/id=Warwick" (without the quotation marks) to the target of an OnlyR desktop shortcut and then launch the program, your recordings will be stored in the MyDocuments\OnlyR\Warwick folder. Additionally, any settings you create will be specific to the "Warwick" shortcut.
 
+# Logs
+
+OnlyR keeps a log of basic information and errors in the MyDocuments\OnlyR\Logs folder.
 
