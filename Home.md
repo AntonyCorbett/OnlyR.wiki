@@ -26,7 +26,7 @@ Click the **Recordings...** button to open a Windows Explorer window at the loca
 
 ## Recording
 
-Click the **Record** button to start recording. The Volume meter displays the volume level. If necessary, you can adjust the volume using the Windows recording volume app. Audio is recorded directly to MP3 file in a temporary location and when you click the **Stop** button the file is transferred to the recording destination (See the **Recordings...** button on the Settings window).
+Click the **Record** button to start recording. The Volume meter displays the volume level. If necessary, you can adjust the volume using the Windows recording volume app. Audio is recorded directly to MP3 file in a temporary location and when you click the **Stop** button the file is transferred to the recording destination (See the **Recordings...** button in the Settings window).
 
 ## Command-Line Options
 
