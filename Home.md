@@ -14,15 +14,19 @@ Click the **Settings** button to display the Settings window as shown below:
 
 Settings are as follows:
 
-* Recording device - The Windows recording device to use
-* Sample rate - The rate at which audio is sampled (higher = better quality / larger file size). Default is 44100 kHz
-* Channels - Mono or stereo. Choose mono unless recording music
-* MP3 bit-rate - A metric used when encoding audio in MP3 format (higher = better quality / larger file size). Default is 96 kbits/s which is good enough for speech
-* Max recording time - The maximum time OnlyR will record
-* Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds
-* Genre - The text to place in the MP3 Genre tag
+* Recording device - The Windows recording device to use.
+* Sample rate - The rate at which audio is sampled (higher = better quality / larger file size). Default is 44100 kHz.
+* Channels - Mono or stereo. Choose mono unless recording music.
+* MP3 bit-rate - A metric used when encoding audio in MP3 format (higher = better quality / larger file size). Default is 96 kbits/s which is good enough for speech.
+* Max recording time - The maximum time OnlyR will record.
+* Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds.
+* Genre - The text to place in the MP3 Genre tag.
 
 Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
+
+## Recording
+
+Click the **Record** button to start recording. The Volume meter displays the volume level. If necessary, you can adjust the volume using the Windows recording volume app. Audio is recorded directly to MP3 file in a temporary location and when you click the **Stop** button the file is transferred to the recording destination (See the **Recordings...** button on the Settings window).
 
 ## Command-Line Options
 
