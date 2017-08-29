@@ -2,7 +2,7 @@ This page provides brief instructions on using the OnlyR audio recording softwar
 
 # Installation
 
-Download and run the OnlyRSetup.exe file. OnlyR doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyR from the desktop shortcut or Windows Start menu. The main application window is shown below:
+Download and run the  [OnlyRSetup.exe](https://github.com/AntonyCorbett/OnlyR/releases/latest) file. OnlyR doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyR from the desktop shortcut or Windows Start menu. The main application window is shown below:
 
 ![Main Window](http://cv8.org.uk/soundbox/OnlyR/Images/OnlyR02.png)
 
