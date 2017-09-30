@@ -20,8 +20,10 @@ Settings are as follows:
 * MP3 bit-rate - A metric used when encoding audio in MP3 format (higher = better quality / larger file size). Default is 96 kbits/s which is good enough for speech.
 * Max recording time - The maximum time OnlyR will record.
 * Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds.
+* Start recording on launch - Automatically starts recording when the program is run.
+* Always on top - keeps the window on top of others.
 * Genre - The text to place in the MP3 Genre tag.
-* Recording folder - The root folder for storing recordings. Leave blank to accept the default (MyDocuments\OnlyR).
+* Recordings folder - The root folder for storing recordings. Leave blank to accept the default (MyDocuments\OnlyR).
 
 Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. By default, OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
 
