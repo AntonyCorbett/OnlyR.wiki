@@ -22,6 +22,7 @@ Settings are as follows:
 * Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds.
 * Start recording on launch - Automatically starts recording when the program is run.
 * Always on top - keeps the window on top of others.
+* Allow close when recording - allows the application to be closed while recording. There is a short delay while the recording is faded out (if applicable).
 * Genre - The text to place in the MP3 Genre tag.
 * Recordings folder - The root folder for storing recordings. Leave blank to accept the default (MyDocuments\OnlyR).
 
