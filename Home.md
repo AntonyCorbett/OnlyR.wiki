@@ -36,7 +36,11 @@ Click the **Record** button to start recording. The Volume meter displays the vo
 
 You can specify the "/id=" command-line option to include a unique identifier when storing settings and recordings. For example, if you append "/id=Warwick" (without the quotation marks) to the target of an OnlyR desktop shortcut and then launch the program, your recordings will be stored in the MyDocuments\OnlyR\Warwick folder. Additionally, any settings you create will be specific to the "Warwick" shortcut.
 
-The "-nogpu" switch can be specified if you want to disable all hardware graphics acceleration for the OnlyR application. This should only be used if the main window does not render properly (very occasionally a graphics device driver is incompatible with Microsoft WPF applications).
+The "--nogpu" switch can be specified if you want to disable all hardware graphics acceleration for the OnlyR application. This should only be used if the main window does not render properly (very occasionally a graphics device driver is incompatible with Microsoft WPF applications).
+
+The "--nosettings" switch can be specified if you want to hide the "Settings" button.
+
+The "--nofolder" switch can be specified if you want to hide the "Recordings folder" button.
 
 # Logs
 
