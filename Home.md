@@ -10,7 +10,7 @@ Download and run the  [OnlyRSetup.exe](https://github.com/AntonyCorbett/OnlyR/re
 
 Click the **Settings** button to display the Settings window as shown below:
 
-![Settings Window](http://cv8.org.uk/soundbox/OnlyR/Images/OnlyR03.png)
+![Settings Window](http://cv8.org.uk/soundbox/OnlyR/Images/OnlyR05.png)
 
 Settings are as follows:
 
