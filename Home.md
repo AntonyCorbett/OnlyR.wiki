@@ -32,6 +32,10 @@ Click the **Recordings...** button to open a Windows Explorer window at the loca
 
 Click the **Record** button to start recording. The Volume meter displays the volume level. If necessary, you can adjust the volume using the Windows recording volume app. Audio is recorded directly to MP3 file in a temporary location and when you click the **Stop** button the file is transferred to the recording destination (See the **Recordings...** button in the Settings window).
 
+## Copying
+
+You can access the recordings via the "Folder recordings" button. Alternatively, if you insert a removable USB drive, OnlyR displays a "Save" button which can be used to automatically save today's recordings to the inserted device(s).
+
 ## Command-Line Options
 
 You can specify the "/id=" command-line option to include a unique identifier when storing settings and recordings. For example, if you append "/id=Warwick" (without the quotation marks) to the target of an OnlyR desktop shortcut and then launch the program, your recordings will be stored in the MyDocuments\OnlyR\Warwick folder. Additionally, any settings you create will be specific to the "Warwick" shortcut.
@@ -41,6 +45,8 @@ The "--nogpu" switch can be specified if you want to disable all hardware graphi
 The "--nosettings" switch can be specified if you want to hide the "Settings" button.
 
 The "--nofolder" switch can be specified if you want to hide the "Recordings folder" button.
+
+The "--nosave" switch can be specified if you want to hide the "Save" button.
 
 # Logs
 
