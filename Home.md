@@ -25,6 +25,7 @@ Settings are as follows:
 * Allow close when recording - allows the application to be closed while recording. There is a short delay while the recording is faded out (if applicable).
 * Genre - The text to place in the MP3 Genre tag.
 * Recordings folder - The root folder for storing recordings. Leave blank to accept the default (MyDocuments\OnlyR).
+* Recordings lifetime - Select a lifetime for recordings. OnlyR automatically removes them according to your schedule.
 
 Click the **Recordings...** button to open a Windows Explorer window at the location of recorded files. By default, OnlyR stores recordings in the MyDocuments\OnlyR folder, and within date-specific sub-folders.
 
