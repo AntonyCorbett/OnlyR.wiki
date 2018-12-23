@@ -33,8 +33,6 @@ Click the **Recordings...** button to open a Windows Explorer window at the loca
 
 Click the **Record** button to start recording. The Volume meter displays the volume level. If necessary, you can adjust the volume using the Windows recording volume app. Audio is recorded directly to MP3 file in a temporary location and when you click the **Stop** button the file is transferred to the recording destination (See the **Recordings...** button in the Settings window).
 
-Note that if you want to use a recording device that is not the default, make sure OnlyR is recording then open Windows "Sound mixer options" and specify the required Input device.
-
 ## Copying
 
 You can access the recordings via the "Folder recordings" button. Alternatively, if you insert a removable USB drive, OnlyR displays a "Save" button which can be used to automatically save today's recordings to the inserted device(s).
