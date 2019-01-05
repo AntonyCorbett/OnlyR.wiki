@@ -53,3 +53,6 @@ The "--nosave" switch can be specified if you want to hide the "Save" button.
 
 OnlyR keeps a log of basic information and errors in the MyDocuments\OnlyR\Logs folder.
 
+# Tech Support
+
+If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyR/issues) page (use the **New issue** button and follow the instructions). Note that all of these pages are in the public domain.
