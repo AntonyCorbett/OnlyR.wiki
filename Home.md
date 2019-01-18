@@ -55,4 +55,10 @@ OnlyR keeps a log of basic information and errors in the MyDocuments\OnlyR\Logs 
 
 # Tech Support
 
-If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyR/issues) page (use the **New issue** button and follow the instructions). Note that all of these pages are in the public domain.
+If you need help, have a question or suggestion, or want to report a bug please do so in the [Issues](https://github.com/AntonyCorbett/OnlyR/issues) page (use the **New issue** button and follow the instructions). Note that all of the issues are in the public domain and the correspondence is permanent and searchable.
+
+**Important**
+
+* Search before you open an issue. Feel free to add comments to existing issues even if they are closed.
+* Restrict your new issue to a single subject.
+* Submit as much information as you can. Clicking the **New issue** button provides a good template.
