@@ -14,7 +14,8 @@ Click the **Settings** button to display the Settings window as shown below:
 
 Settings are as follows:
 
-* Recording device - The Windows recording device to use.
+* Recording device - The Windows recording device to use. Note this option is not available if the "Use loopback capture option" is selected.
+* Use loopback capture - Record what you hear from your computer system (used to record video conference meetings, etc).
 * Sample rate - The rate at which audio is sampled (higher = better quality / larger file size). Default is 44100 kHz.
 * Channels - Mono or stereo. Choose mono unless recording music.
 * Bit rate - A metric used when encoding audio in MP3 format (higher = better quality / larger file size). Default is 96 kbits/s which is good enough for speech.
