@@ -1,4 +1,4 @@
-This page provides brief instructions on using the OnlyR audio recording software. It runs on Windows 10 and requires .NET 5
+This page provides brief instructions on using the OnlyR audio recording software. It runs on Windows 10 and later.
 
 # Installation
 
