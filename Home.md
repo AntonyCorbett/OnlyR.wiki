@@ -23,6 +23,7 @@ Settings are as follows:
 * Stop on period of silence - Recording stops automatically after a specified period of silence. Default is "Disabled".
 * Slience detection - Specify the maximum recording volume level that is considered to be silent. This setting is used in conjunction with the above.
 * Fade out recordings - When stopping a recording, OnlyR will fade out the audio over a few seconds.
+* Show pause control - Shows a pause button during recording so that you can pause and resume.
 * Start recording on launch - Automatically starts recording when the program is run.
 * Always on top - keeps the window on top of others.
 * Allow close when recording - allows the application to be closed while recording. There is a short delay while the recording is faded out (if applicable).
